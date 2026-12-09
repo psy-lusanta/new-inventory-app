@@ -142,7 +142,7 @@ export default function Navbar() {
 
         {/* Search Dropdown */}
         {showDropdown && (
-          <div className="absolute top-full left-0 right-0 mt-1 bg-white dark:bg-[#1a1d2e] rounded-xl shadow-lg border border-gray-100 dark:border-[#2a2d3e] overflow-hidden z-50">
+          <div className="absolute top-full left-0 right-0 mt-1 bg-white dark:bg-[#1a1d2e] rounded-xl shadow-lg border border-gray-100 dark:border-[#2a2d3e] overflow-hidden z-[9999]">
             {isSearching ? (
               <div className="p-4 text-sm text-gray-400 text-center">Searching...</div>
             ) : results.length === 0 ? (

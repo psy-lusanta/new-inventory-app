@@ -671,7 +671,7 @@ export default function TableViewPage() {
       <div className="bg-white dark:bg-[#1a1d2e] rounded-xl border border-gray-100 dark:border-[#2a2d3e] shadow-sm overflow-hidden">
         <div className="overflow-auto max-h-[calc(100vh-280px)]">
           <table className="w-full text-sm">
-            <thead className="sticky top-0 z-40">
+            <thead className="sticky top-0 z-20">
               <tr className="border-b border-gray-100 dark:border-[#2a2d3e] bg-gray-50 dark:bg-[#0f1117]">
                 {table.fields
                   .filter((f) => visibleColumns[f.fieldName])
@@ -708,7 +708,7 @@ export default function TableViewPage() {
                   (field) => (
                     <th
                       key={field.key}
-                      className="text-left px-4 py-3 text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider whitespace-nowrap"
+                      className="text-left z-40 px-4 py-3 text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider whitespace-nowrap"
                     >
                       <button
                         onClick={() => handleSort(field.key)}
@@ -721,7 +721,7 @@ export default function TableViewPage() {
                   ),
                 )}
                 {isStaffOrAdmin && (
-                  <th className="sticky right-0 z-40 bg-gray-50 dark:bg-[#0f1117] px-4 py-3 text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider">
+                  <th className="sticky right-0 bg-gray-50 dark:bg-[#0f1117] px-4 py-3 text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider">
                     <div className="flex items-center justify-between gap-2">
                       <span>Actions</span>
                       <div ref={columnPickerRef} className="relative">

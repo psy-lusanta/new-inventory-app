@@ -117,9 +117,6 @@ export default function ChangePasswordModal({ onClose }: Props) {
         WebkitBackdropFilter: "blur(8px)",
         backgroundColor: "rgba(0,0,0,0.5)",
       }}
-      onMouseDown={(e) => {
-        if (e.target === e.currentTarget) onClose();
-      }}
     >
       <div
         className="bg-white dark:bg-[#1a1d2e] rounded-2xl shadow-xl w-full max-w-md flex flex-col"
